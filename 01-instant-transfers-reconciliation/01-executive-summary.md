@@ -3,7 +3,7 @@ Kestrel Retail Bank (fictional) sends about 600,000 outbound euro transfers a mo
 This case study defines the replacement: an instant-transfer flow that reserves funds before sending, treats an unanswered payment as a first-class UNKNOWN state, never resubmits blindly, reconciles itself hourly, and routes every manual correction through maker-checker approval.
 
 ## Who loses money or time today
-• Customers: transfers made after the 16:00 cut-off arrive the next business day, the app shows “pending” for hours, and a retry after a timeout can cause a second debit.
+* ** • Customers: ** transfers made after the 16:00 cut-off arrive the next business day, the app shows “pending” for hours, and a retry after a timeout can cause a second debit.
 • Contact centre: 18% of transfer-related contacts are “where is my payment?”. Each duplicate costs about 14 minutes of handling plus a manual reversal, roughly 590 hours a month.
 • Payments Operations: three analysts reconcile by hand and finish at T+2 business days.
 • Finance: about €2.1M sits in suspense at month-end, and the daily close relies on manual explanations.
