@@ -21,8 +21,8 @@ This case study defines the replacement: an instant-transfer flow that reserves 
 * Three-amigos sessions (BA, engineer, tester) on every story before it entered a sprint.
 
 ## Target KPIs (all baseline figures are synthetic)
-| -- | -- | -- | -- |
 | KPI	| AS-IS baseline | Target six months after go-live | Measured by |
+| -- | -- | -- | -- |
 | Time to final status (p95) | Hours; next business day after cut-off | 10 seconds or less | Payment timestamps |
 | Duplicate debits per 100,000 submissions | 420	| Under 1	| Query Q3 |
 | Payments in UNKNOWN beyond 15 minutes	| Not tracked	| 0	| Query Q1 |
