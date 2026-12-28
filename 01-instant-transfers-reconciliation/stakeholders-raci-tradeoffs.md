@@ -1,6 +1,6 @@
 ## 2. Scope, regulatory drivers and constraints
-| -- | -- |
 | In scope (Release 1)	| Out of scope (later phases) |
+| -- | -- |
 | Outbound instant euro transfers from mobile and web	| Inbound instant payments |
 | Payee verification, authentication and risk decision	| Cross-border and FX transfers (design hook in F13) |
 | Reservation, CSM submission and final-status handling	| Card payments and chargebacks |
