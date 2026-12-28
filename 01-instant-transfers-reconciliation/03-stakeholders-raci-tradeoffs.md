@@ -6,7 +6,7 @@ PO = Head of Payments (product owner); DIG = Head of Digital Channels; OPS = Pay
 | Business rules and MoSCoW priorities	| PO	| BA	| MLRO, FIN, OPS, SEC	| ENG, QA, AUD |
 | Risk and sanctions decision rules	| MLRO	| FRD, BA	| ENG, SEC	| PO, OPS |
 | Orchestration and ledger build	| ENG	| ENG	| BA, SEC	| QA, OPS |
-| CSM and payee-verification integration	| ENG	| ENG, VND	BA, SEC	PO, FIN
+| CSM and payee-verification integration	| ENG	| ENG, VND	| BA, SEC	| PO, FIN |
 | Reconciliation rules and break workflow	| OPS	| BA, ENG	| FIN, AUD	| PO |
 | Maker-checker limits and segregation of duties	| RISK | BA, OPS	| FIN, AUD, SEC	| PO |
 | Customer messages and screens | DIG	| BA	| MLRO, CS	| OPS |
@@ -16,7 +16,7 @@ PO = Head of Payments (product owner); DIG = Head of Digital Channels; OPS = Pay
 
 ## Trade-offs I negotiated
 | ID	| Tension	Decision and rationale	Cost accepted |
-| -- | -- |
+| -- | -- | -- | -- |
 | T1	| Latency vs checks inside a 10-second limit	| Payee verification runs before the customer confirms, outside the budget. The risk decision and the fund reservation run in parallel inside it.	| The customer sees the verification result on the review screen before confirming |
 | T2	| Sanctions potential matches: hold vs reject	| A manual review cannot finish in 10 seconds, so a potential match is not sent instantly. The customer sees Compliance-approved neutral wording and can send as a standard transfer that Compliance reviews.	| Some legitimate customers lose instant delivery; thresholds are reviewed monthly with the MLRO |
 | T3	| UNKNOWN status: release the hold quickly vs keep it	| Keep the hold until a final status is known. Releasing it risks a payment that settles while the customer can spend the money again.	| Available balance can look lower for a few minutes; mitigated by clear messaging |
