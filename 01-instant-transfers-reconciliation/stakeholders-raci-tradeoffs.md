@@ -10,8 +10,8 @@
 | Recall request and return processing (Release 2 stories)	|
 
 ## Regulatory drivers (illustrative)
-| -- | -- | -- |
 | Driver	| What it means for requirements	| Where it lands |
+| -- | -- | -- |
 | Instant payments regulation (euro area): 24/7 transfers, funds in seconds, payee verification, same price as standard transfers	| No batch cut-off for instant payments, verify the payee before authorization, no instant surcharge	| BR-01, BR-04 |
 | PSD2 strong customer authentication	| Authentication tied to the amount and the payee (dynamic linking)	| BR-04 |
 | AML, counter-terrorist financing and sanctions rules	| Real-time risk decision, screening approach agreed with Compliance, no tipping-off, record keeping	| BR-06, BR-07, BR-08 |
