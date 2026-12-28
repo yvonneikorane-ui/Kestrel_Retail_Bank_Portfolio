@@ -15,7 +15,7 @@ PO = Head of Payments (product owner); DIG = Head of Digital Channels; OPS = Pay
 | Daily close sign-off	| FIN	| Finance analysts	| OPS	| AUD |
 
 ## Trade-offs I negotiated
-| ID	| Tension	Decision and rationale	Cost accepted |
+| ID	| Tension	| Decision and rationale	| Cost accepted |
 | -- | -- | -- | -- |
 | T1	| Latency vs checks inside a 10-second limit	| Payee verification runs before the customer confirms, outside the budget. The risk decision and the fund reservation run in parallel inside it.	| The customer sees the verification result on the review screen before confirming |
 | T2	| Sanctions potential matches: hold vs reject	| A manual review cannot finish in 10 seconds, so a potential match is not sent instantly. The customer sees Compliance-approved neutral wording and can send as a standard transfer that Compliance reviews.	| Some legitimate customers lose instant delivery; thresholds are reviewed monthly with the MLRO |
